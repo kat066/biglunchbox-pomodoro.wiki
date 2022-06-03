@@ -28,4 +28,7 @@ Jest - JS unit testing. Integrates with GitHub Actions to run unit tests and upd
 
 ## Pipeline Video
 
-[pipeline video](files/PipelineVIdeo.mp4 "PipelineVIdeo")
+
+https://user-images.githubusercontent.com/63212870/171967558-1208ae58-5634-4e34-bc77-195bc9908f2b.mp4
+
+
